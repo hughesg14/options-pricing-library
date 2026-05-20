@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Editable install artefact (pip install -e .)
+*.pth
+
+# Plotly HTML exports from examples/_show()
+output/
+*.html
+
+data/
+*.csv
+*.parquet
+*.feather
+
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+.mypy_cache/
+.ruff_cache/
+
+.ipynb_checkpoints/
+*.ipynb
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm / JetBrains
+.idea/
+# macOS
+.DS_Store
+.AppleDouble
+
+# Linux
+*~
+
+# Windows
+Thumbs.db
+desktop.ini
